@@ -62,15 +62,16 @@
         <span class="pub-num" aria-hidden="true">[3]</span>
         <div class="pub-body">
           <h3>CARD: Cross-component Audio Representation Distillation for Encoder-Free Audio Captioning</h3>
-          <p class="pub-authors"><span class="me">Ganesh Pavan Kartikeya Bharadwaj Kolluri</span>, Yuchen Zhang, Michael Kampouridis, Ravi Shekhar. <em>IEEE Spoken Language Technology Workshop (SLT)</em>, Palermo, December 2026. To appear.</p>
+          <p class="pub-authors"><span class="me">Ganesh Pavan Kartikeya Bharadwaj Kolluri</span>, Yuchen Zhang, Michael Kampouridis, Ravi Shekhar. <em>IEEE Spoken Language Technology Workshop (SLT)</em>, Palermo, December 2026.</p>
           <p class="pub-finding"><span class="finding-label">Key finding</span>Removes the audio encoder at inference through cross-component knowledge distillation. A 13.2M-parameter projector supports encoder-free audio captioning.</p>
           <p class="pub-abstract">Most audio captioning systems retain a pretrained audio encoder at inference. CARD explores whether that encoder's knowledge can instead be distilled into a smaller architecture. During training, a pretrained audio teacher transfers representations into a 13.2M-parameter projector and the language model; the teacher is discarded for inference. Cross-component distillation improves CIDEr-D by 11.9 on AudioCaps and 5.0 on Clotho over LLM-only distillation. CARD reaches 55.4 CIDEr-D on AudioCaps, compared with 66.4 for an encoder-retaining reference, illustrating both the potential and remaining performance gap of encoder-free captioning.</p>
           <div class="pub-links">
-            <span class="badge">Accepted</span>
             <a href="https://arxiv.org/abs/2607.04619" target="_blank" rel="noopener">arXiv</a>
             <a href="https://arxiv.org/pdf/2607.04619" target="_blank" rel="noopener">PDF</a>
             <a href="https://github.com/karthikbharadhwajKB/CARD" target="_blank" rel="noopener">Code</a>
+            <a href="https://karthikbharadhwajkb.github.io/CARD/">Project page</a>
             <a href="https://huggingface.co/spaces/KarthikKB1998/CARD-Audio-Captioning" target="_blank" rel="noopener">Demo</a>
+            <a href="https://github.com/karthikbharadhwajKB/CARD-SLT2026-poster/blob/main/poster.pdf" target="_blank" rel="noopener">Poster</a>
             <button type="button" class="linkbtn" data-toggle="bib-card">BibTeX</button>
           </div>
           <pre class="bibtex" id="bib-card" hidden>@inproceedings{kolluri2026card,
@@ -92,24 +93,27 @@
         <span class="pub-num" aria-hidden="true">[2]</span>
         <div class="pub-body">
           <h3>Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned Speech-LLMs</h3>
-          <p class="pub-authors"><span class="me">Ganesh Pavan Kartikeya Bharadwaj Kolluri</span>, Michael Kampouridis, Ravi Shekhar. <em>IMPACT-SPEECH Workshop at EMNLP 2026</em>, Budapest, October 2026. To appear (oral).</p>
+          <p class="pub-authors"><span class="me">Ganesh Pavan Kartikeya Bharadwaj Kolluri</span>, Michael Kampouridis, Ravi Shekhar. <em>IMPACT-SPEECH Workshop at EMNLP 2026</em>, Budapest, October 2026, pp. 67–80. Oral presentation.</p>
           <p class="pub-finding"><span class="finding-label">Key finding</span>Pruning can widen recognition disparities between speaker groups even when aggregate accuracy appears stable or improves in a reported experimental setting.</p>
           <p class="pub-abstract">Evaluating compression only through average word error rate can hide unequal effects across speakers. Using Fair-Speech and Common Voice, this study examines how pruning SLAM-ASR changes group-level recognition performance. In one Fair-Speech Whisper-Large experiment, removing two encoder layers improves aggregate WER from 21.6% to 21.1%, while WER increases for Black speakers. Across greater pruning depth, the Black–Asian WER gap expands from 13.5 to 24.5 percentage points. Accent gaps on Common Voice persist but do not clearly widen. The findings support including per-group and worst-group WER in model evaluation.</p>
           <div class="pub-links">
-            <span class="badge">Accepted</span>
+            <a href="https://aclanthology.org/2026.impactspeech-1.7/" target="_blank" rel="noopener">ACL Anthology</a>
             <a href="https://arxiv.org/abs/2609.38106" target="_blank" rel="noopener">arXiv</a>
             <a href="https://arxiv.org/pdf/2609.38106" target="_blank" rel="noopener">PDF</a>
             <a href="https://github.com/karthikbharadhwajKB/SpeechLLM-Pruning-Fairness" target="_blank" rel="noopener">Code</a>
             <button type="button" class="linkbtn" data-toggle="bib-fairness">BibTeX</button>
           </div>
           <pre class="bibtex" id="bib-fairness" hidden>@inproceedings{kolluri2026fairness,
-  title     = {Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned Speech-{LLM}s},
-  author    = {Kolluri, Ganesh Pavan Kartikeya Bharadwaj and Kampouridis, Michael and Shekhar, Ravi},
-  booktitle = {Proceedings of the IMPACT-SPEECH Workshop (Identifying, Measuring, Preventing, and Assessing Consequences of Bias in Speech LLMs) at EMNLP 2026},
-  month     = oct,
-  year      = {2026},
-  address   = {Budapest, Hungary},
-  note      = {To appear},
+  title         = {Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned Speech-{LLM}s},
+  author        = {Kolluri, Ganesh Pavan Kartikeya Bharadwaj and Kampouridis, Michael and Shekhar, Ravi},
+  booktitle     = {Proceedings of the {IMPACT}-{SPEECH} Workshop: Identifying, Measuring, Preventing, and Assessing Consequences of Bias in Speech {LLM}s},
+  month         = oct,
+  year          = {2026},
+  address       = {Budapest, Hungary},
+  publisher     = {Association for Computational Linguistics},
+  pages         = {67--80},
+  url           = {https://aclanthology.org/2026.impactspeech-1.7/},
+  doi           = {10.18653/2026.impactspeech-1.7},
   eprint        = {2609.38106},
   archivePrefix = {arXiv},
   primaryClass  = {cs.SD}
@@ -169,7 +173,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <p>© 2026 Ganesh Pavan Kartikeya Bharadwaj Kolluri</p>
-      <p>Last updated October 2026</p>
+      <p>Last updated December 2026</p>
     </div>
   </footer>
 
